@@ -6,6 +6,10 @@
 
 > Orders, prices and stock are sample data kept in the browser.
 
+**[Live demo](https://carpente.vercel.app)**
+
+[Watch the promo video](assets/promo.mp4)
+
 ## Features
 
 - Measure a room and design a cabinet or desk
@@ -29,6 +33,13 @@
 
 React, TypeScript, Vite.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The code is in a private repository.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
